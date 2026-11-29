@@ -1,6 +1,6 @@
 <!-- word_basket start -->
-| openness | integrity | flexibility |
-| :------: | :-------: | :---------: |
+| tenderness | synthesis | beauty |
+| :--------: | :-------: | :----: |
 
 <details>
   <summary>These words are chosen at random each day. ✨</summary>
