@@ -1,6 +1,6 @@
 <!-- word_basket start -->
-| purpose | spontaneity | release |
-| :-----: | :---------: | :-----: |
+| truth | delight | release |
+| :---: | :-----: | :-----: |
 
 <details>
   <summary>These words are chosen at random each day. ✨</summary>
