@@ -1,6 +1,6 @@
 <!-- word_basket start -->
-| truth | delight | release |
-| :---: | :-----: | :-----: |
+| compassion | simplicity | play |
+| :--------: | :--------: | :--: |
 
 <details>
   <summary>These words are chosen at random each day. ✨</summary>
