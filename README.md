@@ -1,6 +1,6 @@
 <!-- word_basket start -->
-| joy | adventure | flexibility |
-| :-: | :-------: | :---------: |
+| expectancy | integrity | truth |
+| :--------: | :-------: | :---: |
 
 <details>
   <summary>These words are chosen at random each day. ✨</summary>
