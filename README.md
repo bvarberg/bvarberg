@@ -1,6 +1,6 @@
 <!-- word_basket start -->
-| abundance | peace | excellence |
-| :-------: | :---: | :--------: |
+| courage | clarity | release |
+| :-----: | :-----: | :-----: |
 
 <details>
   <summary>These words are chosen at random each day. ✨</summary>
