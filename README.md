@@ -1,6 +1,6 @@
 <!-- word_basket start -->
-| courage | clarity | release |
-| :-----: | :-----: | :-----: |
+| communication | light | courage |
+| :-----------: | :---: | :-----: |
 
 <details>
   <summary>These words are chosen at random each day. ✨</summary>
