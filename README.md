@@ -1,6 +1,6 @@
 <!-- word_basket start -->
-| communication | light | courage |
-| :-----------: | :---: | :-----: |
+| delight | depth | grace |
+| :-----: | :---: | :---: |
 
 <details>
   <summary>These words are chosen at random each day. ✨</summary>
