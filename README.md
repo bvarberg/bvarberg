@@ -1,6 +1,6 @@
 <!-- word_basket start -->
-| delight | depth | grace |
-| :-----: | :---: | :---: |
+| delight | freedom | play |
+| :-----: | :-----: | :--: |
 
 <details>
   <summary>These words are chosen at random each day. ✨</summary>
