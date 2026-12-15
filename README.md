@@ -1,6 +1,6 @@
 <!-- word_basket start -->
-| delight | freedom | play |
-| :-----: | :-----: | :--: |
+| humor | enthusiasm | honesty |
+| :---: | :--------: | :-----: |
 
 <details>
   <summary>These words are chosen at random each day. ✨</summary>
