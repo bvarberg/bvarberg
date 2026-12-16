@@ -1,6 +1,6 @@
 <!-- word_basket start -->
-| patience | beauty | flexibility |
-| :------: | :----: | :---------: |
+| purpose | willingness | balance |
+| :-----: | :---------: | :-----: |
 
 <details>
   <summary>These words are chosen at random each day. ✨</summary>
