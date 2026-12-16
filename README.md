@@ -1,6 +1,6 @@
 <!-- word_basket start -->
-| humor | enthusiasm | honesty |
-| :---: | :--------: | :-----: |
+| patience | beauty | flexibility |
+| :------: | :----: | :---------: |
 
 <details>
   <summary>These words are chosen at random each day. ✨</summary>
