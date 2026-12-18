@@ -1,6 +1,6 @@
 <!-- word_basket start -->
-| depth | adventure | honesty |
-| :---: | :-------: | :-----: |
+| expectancy | light | honesty |
+| :--------: | :---: | :-----: |
 
 <details>
   <summary>These words are chosen at random each day. ✨</summary>
