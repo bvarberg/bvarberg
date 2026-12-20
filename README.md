@@ -1,6 +1,6 @@
 <!-- word_basket start -->
-| grace | humor | abundance |
-| :---: | :---: | :-------: |
+| expectancy | openness | peace |
+| :--------: | :------: | :---: |
 
 <details>
   <summary>These words are chosen at random each day. ✨</summary>
