@@ -1,6 +1,6 @@
 <!-- word_basket start -->
-| forgiveness | love | gratitude |
-| :---------: | :--: | :-------: |
+| efficiency | expectancy | excellence |
+| :--------: | :--------: | :--------: |
 
 <details>
   <summary>These words are chosen at random each day. ✨</summary>
