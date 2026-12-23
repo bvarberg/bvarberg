@@ -1,6 +1,6 @@
 <!-- word_basket start -->
-| efficiency | expectancy | excellence |
-| :--------: | :--------: | :--------: |
+| peace | enough | patience |
+| :---: | :----: | :------: |
 
 <details>
   <summary>These words are chosen at random each day. ✨</summary>
