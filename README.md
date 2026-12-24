@@ -1,6 +1,6 @@
 <!-- word_basket start -->
-| peace | enough | patience |
-| :---: | :----: | :------: |
+| adventure | compassion | clarity |
+| :-------: | :--------: | :-----: |
 
 <details>
   <summary>These words are chosen at random each day. ✨</summary>
