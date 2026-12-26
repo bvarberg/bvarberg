@@ -1,6 +1,6 @@
 <!-- word_basket start -->
-| trust | willingness | inspiration |
-| :---: | :---------: | :---------: |
+| efficiency | clarity | trust |
+| :--------: | :-----: | :---: |
 
 <details>
   <summary>These words are chosen at random each day. ✨</summary>
