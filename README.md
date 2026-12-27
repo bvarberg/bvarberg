@@ -1,6 +1,6 @@
 <!-- word_basket start -->
-| efficiency | clarity | trust |
-| :--------: | :-----: | :---: |
+| creativity | understanding | willingness |
+| :--------: | :-----------: | :---------: |
 
 <details>
   <summary>These words are chosen at random each day. ✨</summary>
