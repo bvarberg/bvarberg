@@ -1,6 +1,6 @@
 <!-- word_basket start -->
-| creativity | understanding | willingness |
-| :--------: | :-----------: | :---------: |
+| renewal | gratitude | surrender |
+| :-----: | :-------: | :-------: |
 
 <details>
   <summary>These words are chosen at random each day. ✨</summary>
