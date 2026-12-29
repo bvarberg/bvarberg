@@ -1,6 +1,6 @@
 <!-- word_basket start -->
-| renewal | gratitude | surrender |
-| :-----: | :-------: | :-------: |
+| balance | freedom | simplicity |
+| :-----: | :-----: | :--------: |
 
 <details>
   <summary>These words are chosen at random each day. ✨</summary>
