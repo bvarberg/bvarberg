@@ -1,6 +1,6 @@
 <!-- word_basket start -->
-| balance | freedom | simplicity |
-| :-----: | :-----: | :--------: |
+| enough | courage | surrender |
+| :----: | :-----: | :-------: |
 
 <details>
   <summary>These words are chosen at random each day. ✨</summary>
