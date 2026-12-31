@@ -1,6 +1,6 @@
 <!-- word_basket start -->
-| enough | courage | surrender |
-| :----: | :-----: | :-------: |
+| balance | love | purification |
+| :-----: | :--: | :----------: |
 
 <details>
   <summary>These words are chosen at random each day. ✨</summary>
