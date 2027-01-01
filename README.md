@@ -1,6 +1,6 @@
 <!-- word_basket start -->
-| balance | love | purification |
-| :-----: | :--: | :----------: |
+| honesty | compassion | purpose |
+| :-----: | :--------: | :-----: |
 
 <details>
   <summary>These words are chosen at random each day. ✨</summary>
